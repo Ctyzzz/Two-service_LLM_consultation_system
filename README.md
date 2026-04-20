@@ -91,7 +91,7 @@
 ## Auth Service
 
 ### Registration
-![Register](docs/screenshots/register.png)
+![Register](docs/screenshots/register.jpg)
 
 ### Login
 ![Login](docs/screenshots/login.png)
